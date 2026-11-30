@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="466" viewBox="0 0 600 466" font-family="Roboto, Helvetica, Arial, sans-serif">
+<style>@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap");</style>
+<rect width="600" height="466" fill="#FFFFFF"/>
+<text x="16" y="36" font-size="20" font-weight="700" fill="#1A1A1A">¿En cuántos municipios gana cada partido?</text>
+<text x="16" y="62" font-size="13" fill="#6B6F76">Elecciones generales 29-N de 2026 frente a julio de 2023</text>
+<rect x="16" y="73" width="12" height="10" fill="#1A1A1A"/><text x="33" y="82" font-size="12" fill="#1A1A1A">2026</text>
+<rect x="78" y="73" width="12" height="10" fill="#C9CCD1"/><text x="95" y="82" font-size="12" fill="#1A1A1A">2023</text>
+<text x="118" y="117.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">PP</text>
+<rect x="126" y="98" width="348.0" height="13" fill="#1D84CE"/>
+<rect x="126" y="113" width="339.6997811816193" height="13" fill="#C9CCD1"/>
+<text x="480.0" y="109" font-size="13" font-weight="700" fill="#1A1A1A">4.570</text>
+<text x="471.6997811816193" y="124" font-size="11" fill="#6B6F76">4.461</text>
+<text x="118" y="161.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">PSOE</text>
+<rect x="126" y="142" width="187.85908096280087" height="13" fill="#E30613"/>
+<rect x="126" y="157" width="209.40919037199126" height="13" fill="#C9CCD1"/>
+<text x="319.8590809628009" y="153" font-size="13" font-weight="700" fill="#1A1A1A">2.467</text>
+<text x="341.40919037199126" y="168" font-size="11" fill="#6B6F76">2.750</text>
+<text x="118" y="205.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">ERC</text>
+<rect x="126" y="186" width="29.698030634573303" height="13" fill="#F5A623"/>
+<rect x="126" y="201" width="12.412253829321664" height="13" fill="#C9CCD1"/>
+<text x="161.6980306345733" y="197" font-size="13" font-weight="700" fill="#1A1A1A">390</text>
+<text x="144.41225382932166" y="212" font-size="11" fill="#6B6F76">163</text>
+<text x="118" y="249.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">EH Bildu</text>
+<rect x="126" y="230" width="23.83457330415755" height="13" fill="#A3BE1A"/>
+<rect x="126" y="245" width="19.87483588621444" height="13" fill="#C9CCD1"/>
+<text x="155.83457330415754" y="241" font-size="13" font-weight="700" fill="#1A1A1A">313</text>
+<text x="151.87483588621444" y="256" font-size="11" fill="#6B6F76">261</text>
+<text x="118" y="293.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">Junts</text>
+<rect x="126" y="274" width="12.10765864332604" height="13" fill="#00A9A0"/>
+<rect x="126" y="289" width="22.463894967177243" height="13" fill="#C9CCD1"/>
+<text x="144.10765864332603" y="285" font-size="13" font-weight="700" fill="#1A1A1A">159</text>
+<text x="154.46389496717725" y="300" font-size="11" fill="#6B6F76">295</text>
+<text x="118" y="337.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">Vox</text>
+<rect x="126" y="318" width="5.9396061269146605" height="13" fill="#5AC035"/>
+<rect x="126" y="333" width="2.7413566739606128" height="13" fill="#C9CCD1"/>
+<text x="137.93960612691467" y="329" font-size="13" font-weight="700" fill="#1A1A1A">78</text>
+<text x="134.7413566739606" y="344" font-size="11" fill="#6B6F76">36</text>
+<text x="118" y="381.0" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">PNV</text>
+<rect x="126" y="362" width="2" height="13" fill="#008D47"/>
+<rect x="126" y="377" width="5.787308533916849" height="13" fill="#C9CCD1"/>
+<text x="134" y="373" font-size="13" font-weight="700" fill="#1A1A1A">15</text>
+<text x="137.78730853391684" y="388" font-size="11" fill="#6B6F76">76</text>
+<text x="118" y="418" font-size="14" font-weight="500" fill="#1A1A1A" text-anchor="end">Frente Amplio</text>
+<text x="118" y="435" font-size="11" fill="#6B6F76" text-anchor="end">(Sumar en 2023)</text>
+<rect x="126" y="406" width="2" height="13" fill="#E5007D"/>
+<rect x="126" y="421" width="3.883588621444201" height="13" fill="#C9CCD1"/>
+<text x="134" y="417" font-size="13" font-weight="700" fill="#1A1A1A">9</text>
+<text x="135.8835886214442" y="432" font-size="11" fill="#6B6F76">51</text>
+<line x1="126" y1="92" x2="126" y2="438" stroke="#9AA0A6" stroke-width="1"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="414" viewBox="0 0 600 414" font-family="Roboto, Helvetica, Arial, sans-serif">
+<style>@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap");</style>
+<rect width="600" height="414" fill="#FFFFFF"/>
+<text x="16" y="36" font-size="20" font-weight="700" fill="#1A1A1A">El PP gana en siete de cada diez grandes ciudades</text>
+<text x="16" y="62" font-size="13" fill="#6B6F76">Porcentaje de municipios donde cada partido es primera fuerza, según su número de electores</text>
+<rect x="16" y="81" width="12" height="10" fill="#1D84CE"/><text x="33" y="90" font-size="12" fill="#1A1A1A">PP</text>
+<rect x="65" y="81" width="12" height="10" fill="#E30613"/><text x="82" y="90" font-size="12" fill="#1A1A1A">PSOE</text>
+<rect x="128" y="81" width="12" height="10" fill="#5AC035"/><text x="145" y="90" font-size="12" fill="#1A1A1A">Vox</text>
+<rect x="184" y="81" width="12" height="10" fill="#A7ACB3"/><text x="201" y="90" font-size="12" fill="#1A1A1A">Otros</text>
+<text x="16" y="110" font-size="14" font-weight="500" fill="#1A1A1A">Menos de 1.000 <tspan font-weight="400" fill="#6B6F76" font-size="12">· 5.203 municipios</tspan></text>
+<rect x="16.0" y="118" width="327.5" height="28" fill="#1D84CE"/>
+<text x="22.0" y="137.0" font-size="13" font-weight="700" fill="#FFFFFF">58%</text>
+<rect x="345.5" y="118" width="163.4" height="28" fill="#E30613"/>
+<text x="351.5" y="137.0" font-size="13" font-weight="700" fill="#FFFFFF">29%</text>
+<rect x="510.9" y="118" width="4.4" height="28" fill="#5AC035"/>
+<rect x="517.3" y="118" width="64.7" height="28" fill="#A7ACB3"/>
+<text x="523.3" y="137.0" font-size="13" font-weight="700" fill="#FFFFFF">12%</text>
+<text x="16" y="172" font-size="14" font-weight="500" fill="#1A1A1A">De 1.000 a 5.000 <tspan font-weight="400" fill="#6B6F76" font-size="12">· 1.731 municipios</tspan></text>
+<rect x="16.0" y="180" width="288.1" height="28" fill="#1D84CE"/>
+<text x="22.0" y="199.0" font-size="13" font-weight="700" fill="#FFFFFF">51%</text>
+<rect x="306.1" y="180" width="201.8" height="28" fill="#E30613"/>
+<text x="312.1" y="199.0" font-size="13" font-weight="700" fill="#FFFFFF">36%</text>
+<rect x="509.8" y="180" width="3.6" height="28" fill="#5AC035"/>
+<rect x="515.4" y="180" width="66.6" height="28" fill="#A7ACB3"/>
+<text x="521.4" y="199.0" font-size="13" font-weight="700" fill="#FFFFFF">12%</text>
+<text x="16" y="234" font-size="14" font-weight="500" fill="#1A1A1A">De 5.000 a 20.000 <tspan font-weight="400" fill="#6B6F76" font-size="12">· 780 municipios</tspan></text>
+<rect x="16.0" y="242" width="340.3" height="28" fill="#1D84CE"/>
+<text x="22.0" y="261.0" font-size="13" font-weight="700" fill="#FFFFFF">60%</text>
+<rect x="358.3" y="242" width="167.7" height="28" fill="#E30613"/>
+<text x="364.3" y="261.0" font-size="13" font-weight="700" fill="#FFFFFF">30%</text>
+<rect x="527.9" y="242" width="1.0" height="28" fill="#5AC035"/>
+<rect x="529.4" y="242" width="52.6" height="28" fill="#A7ACB3"/>
+<text x="535.4" y="261.0" font-size="13" font-weight="700" fill="#FFFFFF">10%</text>
+<text x="16" y="296" font-size="14" font-weight="500" fill="#1A1A1A">De 20.000 a 100.000 <tspan font-weight="400" fill="#6B6F76" font-size="12">· 255 municipios</tspan></text>
+<rect x="16.0" y="304" width="365.5" height="28" fill="#1D84CE"/>
+<text x="22.0" y="323.0" font-size="13" font-weight="700" fill="#FFFFFF">65%</text>
+<rect x="383.5" y="304" width="189.6" height="28" fill="#E30613"/>
+<text x="389.5" y="323.0" font-size="13" font-weight="700" fill="#FFFFFF">34%</text>
+<rect x="575.1" y="304" width="6.9" height="28" fill="#A7ACB3"/>
+<text x="16" y="358" font-size="14" font-weight="500" fill="#1A1A1A">Más de 100.000 <tspan font-weight="400" fill="#6B6F76" font-size="12">· 46 municipios</tspan></text>
+<rect x="16.0" y="366" width="405.5" height="28" fill="#1D84CE"/>
+<text x="22.0" y="385.0" font-size="13" font-weight="700" fill="#FFFFFF">72%</text>
+<rect x="423.5" y="366" width="146.2" height="28" fill="#E30613"/>
+<text x="429.5" y="385.0" font-size="13" font-weight="700" fill="#FFFFFF">26%</text>
+<rect x="571.7" y="366" width="10.3" height="28" fill="#A7ACB3"/>
+</svg>
